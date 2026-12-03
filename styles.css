@@ -2,6 +2,15 @@
 .graph-exclusions-title { font-size: var(--font-ui-smaller); color: var(--text-muted); margin: 6px 0 4px; }
 .graph-exclusions-row { display: flex; align-items: center; gap: 6px; padding: 3px 0; }
 .graph-exclusions-row input[type="text"] { flex: 1; min-width: 0; }
-.graph-exclusions-row .clickable-icon { visibility: hidden; padding: 2px; }
-.graph-exclusions-row:hover .clickable-icon { visibility: visible; }
+.graph-exclusions-row .clickable-icon { padding: 2px; opacity: 0.4; }
+.graph-exclusions-row:hover .clickable-icon,
+.graph-exclusions-row .clickable-icon:focus-visible { opacity: 1; }
+.graph-exclusions-row--invalid input[type="text"] { color: var(--text-muted); }
 .graph-exclusions-add { width: 100%; margin-top: 6px; }
+
+.graph-exclusions-suggest { display: flex; align-items: center; gap: 8px; }
+.graph-exclusions-suggest-icon { display: flex; color: var(--text-muted); }
+.graph-exclusions-suggest-icon .svg-icon { width: var(--icon-s); height: var(--icon-s); }
+.graph-exclusions-suggest-text { display: flex; flex-direction: column; min-width: 0; }
+.graph-exclusions-suggest-label,
+.graph-exclusions-suggest-text > div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
